@@ -105,6 +105,14 @@ commit = "2b4aa13a72dd47cd135b06ce5abfccd92e19b24f"
 sha256 = "81c4a0fb721c2b70108a48ed6707643b9f391fa5be2d9f2ea3aea3ccc2d21c13"
 
 [[skills]]
+managed_skill = "open-code-review-delegate"
+source_repository = "alibaba/open-code-review"
+source_path = "skills"
+source_skill = "open-code-review-delegate"
+commit = "d4f568f71d3a9d5c5ec972791b1509e40cd31ad1"
+sha256 = "3195d9085a483655a69672a28be7f31222e0ac55f99bad0cb84669bf1be69e17"
+
+[[skills]]
 managed_skill = "playwright-cli"
 source_repository = "microsoft/playwright-cli"
 source_path = "skills"
