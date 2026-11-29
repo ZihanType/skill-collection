@@ -52,3 +52,6 @@ modern-web-guidance = "modern-web-guidance"
 
 ["microsoft/playwright-cli"."skills"]
 playwright-cli = "playwright-cli"
+
+["alibaba/open-code-review"."skills"]
+open-code-review-delegate = "open-code-review-delegate"
