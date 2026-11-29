@@ -197,8 +197,8 @@ managed_skill = "to-tickets"
 source_repository = "mattpocock/skills"
 source_path = "skills/engineering"
 source_skill = "to-tickets"
-commit = "bbadaa631c37af594e5a05c9cefacd9956136b18"
-sha256 = "6fee8b4292d95cf0bc3d65f52d30f3c13e85ca2785da7b7a59b7eb4ce9b1bf98"
+commit = "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+sha256 = "4be66c96815c2d24377ba5c9209c1dcd376495f4b370184c9837804152c64ae9"
 
 [[skills]]
 managed_skill = "triage"
