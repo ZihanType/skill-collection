@@ -157,8 +157,8 @@ managed_skill = "setup-matt-pocock-skills"
 source_repository = "mattpocock/skills"
 source_path = "skills/engineering"
 source_skill = "setup-matt-pocock-skills"
-commit = "58af1d77d729302e277e034758973e42561a63f8"
-sha256 = "b8ff67ace251570b20f06f3af2ca395bf5ec951be39abf596162930d6b33a844"
+commit = "72188b29f453b07d5759c56e303e1542cb1cea92"
+sha256 = "10674b69c4d477847523b392a7854d29e619bbb44a3356e85aa35400c321364d"
 
 [[skills]]
 managed_skill = "tdd"
