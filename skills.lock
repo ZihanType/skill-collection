@@ -149,8 +149,8 @@ managed_skill = "retro"
 source_repository = "mattpocock/skills"
 source_path = "skills/engineering"
 source_skill = "retro"
-commit = "24fe0ef7737efae15c87225755e9f6f5965e4888"
-sha256 = "bdc872693409d1973957fcfd766bc4dd3779856866f8fc6d11d27f10a755cce9"
+commit = "72188b29f453b07d5759c56e303e1542cb1cea92"
+sha256 = "f57486d3407793c5a1e0c7a07c79f8c9d66ec4b4de4f0cee79ef40d05d5b8adc"
 
 [[skills]]
 managed_skill = "setup-matt-pocock-skills"
