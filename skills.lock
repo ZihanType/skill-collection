@@ -13,8 +13,8 @@ managed_skill = "code-review"
 source_repository = "mattpocock/skills"
 source_path = "skills/engineering"
 source_skill = "code-review"
-commit = "a496f5513d4a4cf889bc48e189e579f4b0bdf6aa"
-sha256 = "f43aaf31605d2a9a7bf19fc872e5384aa907e2ec4861aee5bb42d4500ed14374"
+commit = "58af1d77d729302e277e034758973e42561a63f8"
+sha256 = "31b1b0d79c16df391602b7d3f2d87477d3e87c8e55e7233a4239c0a99d9c2620"
 
 [[skills]]
 managed_skill = "codebase-design"
