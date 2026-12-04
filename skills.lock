@@ -229,8 +229,8 @@ managed_skill = "wizard"
 source_repository = "mattpocock/skills"
 source_path = "skills/engineering"
 source_skill = "wizard"
-commit = "49dd158d1076134a641b33efb035946536778336"
-sha256 = "96047ce35581a28a589f252bbec84a502b6c7d965cabff32ea58ae30c6003f9e"
+commit = "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1"
+sha256 = "a44da3739c2091ca433eaff6c874ab9f395bc19df79e1e63fa1c2cfd0fb1c4db"
 
 [[skills]]
 managed_skill = "writing-for-agents"
