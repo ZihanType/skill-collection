@@ -133,8 +133,8 @@ managed_skill = "prototype"
 source_repository = "mattpocock/skills"
 source_path = "skills/engineering"
 source_skill = "prototype"
-commit = "5b15a47f2d7150f545fbcacbfe381787fc0230dc"
-sha256 = "68c1d97920613f01ac78ec9e8aee2b8a69f365880c42fa44d13e27eb01ede54b"
+commit = "72188b29f453b07d5759c56e303e1542cb1cea92"
+sha256 = "777f38e19fe1c1bf571db8e9617ca9a0fdef31f107614c7b4dc1f962f1e2b4a5"
 
 [[skills]]
 managed_skill = "research"
