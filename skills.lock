@@ -37,8 +37,8 @@ managed_skill = "domain-modeling"
 source_repository = "mattpocock/skills"
 source_path = "skills/engineering"
 source_skill = "domain-modeling"
-commit = "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
-sha256 = "d76b4f0eab468fbd4305c1b5cf93d98a51c4f5402c4e1871c8a46fecf8a0fee3"
+commit = "72188b29f453b07d5759c56e303e1542cb1cea92"
+sha256 = "85730163f7c40af704f0d3322c044613662e67e186d4f06b665cd9f77dcabefd"
 
 [[skills]]
 managed_skill = "grill-me"
