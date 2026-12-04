@@ -85,8 +85,8 @@ managed_skill = "implement-spec"
 source_repository = "mattpocock/skills"
 source_path = "skills/engineering"
 source_skill = "implement-spec"
-commit = "a496f5513d4a4cf889bc48e189e579f4b0bdf6aa"
-sha256 = "74639abfb45dc4819ad6dffcc0f1d97b68d5e17d9ead55cb9b9a7872e13775d9"
+commit = "58af1d77d729302e277e034758973e42561a63f8"
+sha256 = "9e32fbd1cc9eac116be363dd0de8d91ccb6af7c041977e56b89f5419d1287fa7"
 
 [[skills]]
 managed_skill = "improve-codebase-architecture"
