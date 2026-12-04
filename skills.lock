@@ -61,8 +61,8 @@ managed_skill = "grilling"
 source_repository = "mattpocock/skills"
 source_path = "skills/productivity"
 source_skill = "grilling"
-commit = "a496f5513d4a4cf889bc48e189e579f4b0bdf6aa"
-sha256 = "1e1a154ac1382ed779cf6d396afd20df66524b60800f4368df8d51b5c15d0e88"
+commit = "72188b29f453b07d5759c56e303e1542cb1cea92"
+sha256 = "5b938f1767d02568905ab55e93ed55e21e6ebce2121fa14bb0fac79d6c6414f6"
 
 [[skills]]
 managed_skill = "handoff"
