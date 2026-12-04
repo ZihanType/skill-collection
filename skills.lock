@@ -77,8 +77,8 @@ managed_skill = "implement"
 source_repository = "mattpocock/skills"
 source_path = "skills/engineering"
 source_skill = "implement"
-commit = "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
-sha256 = "850f30a07d22d38d7dabaec239a26f42d398aeaaa994426083ca3215522067ad"
+commit = "72188b29f453b07d5759c56e303e1542cb1cea92"
+sha256 = "0df3debc9eff4eca7eeb019c8af0518df6bcd71e25baff143ce137ffc1bddd6d"
 
 [[skills]]
 managed_skill = "implement-spec"
