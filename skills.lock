@@ -69,8 +69,8 @@ managed_skill = "handoff"
 source_repository = "mattpocock/skills"
 source_path = "skills/productivity"
 source_skill = "handoff"
-commit = "6fd947921b935b7e1e69293a200400f0fdd5c15f"
-sha256 = "6c301020eb7855c888270de90bb5754280c062da276bdfc3e4d172421e0c3ffe"
+commit = "4536c43243015826ff5a107fa6379f3f2419ae6c"
+sha256 = "738339d52b2ce3ec84ebb43681fc4e483e44fbd31933146854d9da2d383a7b1b"
 
 [[skills]]
 managed_skill = "implement"
