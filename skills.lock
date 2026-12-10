@@ -5,8 +5,8 @@ managed_skill = "ask-matt"
 source_repository = "mattpocock/skills"
 source_path = "skills/engineering"
 source_skill = "ask-matt"
-commit = "72188b29f453b07d5759c56e303e1542cb1cea92"
-sha256 = "bcfe5f61807afd897bd51fbabe8145abf1cd7c818e4af69e2bd34943dccabe20"
+commit = "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e"
+sha256 = "6fd93a4c32be1fa6de722a8f6e8706a772d8c6a34e5e720f5d87209339f9834b"
 
 [[skills]]
 managed_skill = "code-review"
