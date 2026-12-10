@@ -117,8 +117,8 @@ managed_skill = "playwright-cli"
 source_repository = "microsoft/playwright-cli"
 source_path = "skills"
 source_skill = "playwright-cli"
-commit = "783ef86e2b59985e5af2d0056c64801266c8e0a9"
-sha256 = "ced3e631746333cb4a34fb9264154993409a6a75a14a62e4478b63aef225891d"
+commit = "9baf0b19667cb368f5703707711b4c73a9203b85"
+sha256 = "590ba79040094e2755174ae091c9cbc465a782a1ccca70afe49a0e8400cbc445"
 
 [[skills]]
 managed_skill = "pr"
