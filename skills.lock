@@ -221,8 +221,8 @@ managed_skill = "wayfinder"
 source_repository = "mattpocock/skills"
 source_path = "skills/engineering"
 source_skill = "wayfinder"
-commit = "72188b29f453b07d5759c56e303e1542cb1cea92"
-sha256 = "b255bb1a09f7a17e947e50f7173b6c244fa5ff5698e3a33f1e42b3c0a81321c0"
+commit = "8497ce434abe59d36dc159ef47d46b4f84912c4f"
+sha256 = "a4056392eefde79c906f5ce168b090b2c892e303877aab174b826fdc9e0251fc"
 
 [[skills]]
 managed_skill = "wizard"
