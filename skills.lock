@@ -173,8 +173,8 @@ managed_skill = "teach"
 source_repository = "mattpocock/skills"
 source_path = "skills/productivity"
 source_skill = "teach"
-commit = "3e16bfae7f8810fc16e49adce5e7fe0773c79762"
-sha256 = "1105308fa569fe51e2fdedc1c6f545da482b5055df6e612deefa027000d8a41f"
+commit = "665a2d04a818b88e57e5f535f958794134857c25"
+sha256 = "6d697776e62021a2943f34661196b576df43aa2dd67f6eabd73964d3b4043d05"
 
 [[skills]]
 managed_skill = "to-questionnaire"
