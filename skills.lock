@@ -101,8 +101,8 @@ managed_skill = "modern-web-guidance"
 source_repository = "GoogleChrome/modern-web-guidance"
 source_path = "skills"
 source_skill = "modern-web-guidance"
-commit = "583b65a74d801452949eee62242c1e432b804b1e"
-sha256 = "efa7349c184d5135361ccba193ed81de08a7585ef788ddab6433e06bb897ed6c"
+commit = "f86bda736bdb4cf7391e097b74adb0c2c8b700d0"
+sha256 = "bab3280822b2e6119ca36f5714ed1723cca1a4a50abbc7feccd96fef2b4bf89c"
 
 [[skills]]
 managed_skill = "open-code-review-delegate"
