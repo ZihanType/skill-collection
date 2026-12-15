@@ -93,8 +93,8 @@ managed_skill = "improve-codebase-architecture"
 source_repository = "mattpocock/skills"
 source_path = "skills/engineering"
 source_skill = "improve-codebase-architecture"
-commit = "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1"
-sha256 = "c4a0b7d4f9f5f7a4839ef453fd5db8f0adf040a41a49ae786c6ce0c9dbb15142"
+commit = "665a2d04a818b88e57e5f535f958794134857c25"
+sha256 = "c329af8bc5d1828ef4cbc31854141274e3ea99c36b680bf5ca40e5e2bf40d8d7"
 
 [[skills]]
 managed_skill = "modern-web-guidance"
